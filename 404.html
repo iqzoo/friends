@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, shrink-to-fit=no" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#020517" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta property="og:title" content="IQ Zoo" />
+    <meta property="og:description" content="Can you follow the ball?" />
+    <meta property="og:image" content="https://playiqzoo.com/friends/preview.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>IQ Zoo</title>
+    <style>
+      html, body { height: 100%; background: #020517; overscroll-behavior: none; -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
+      body { overflow: hidden; margin: 0; }
+      #root { display: flex; height: 100%; flex: 1; }
+      /* Until the game has been loaded: the ball shines and fades. */
+      #wait { margin: auto; width: 64px; height: 64px; border-radius: 50%; background: radial-gradient(circle at 36% 30%, #fff8d8 0 8%, #ffd15c 26%, #e08c12 68%, #8a4a04); box-shadow: 0 0 60px 18px rgba(255, 176, 50, 0.35); animation: wait 1.8s ease-in-out infinite alternate; }
+      @keyframes wait { from { opacity: 0.35; transform: scale(0.88); } to { opacity: 1; transform: scale(1); } }
+    </style>
+  <link rel="icon" href="/friends/favicon.ico"/></head>
+  <body>
+    <noscript>IQ Zoo needs JavaScript.</noscript>
+    <div id="root"><div id="wait"></div></div>
+  <script src="/friends/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/friends/_expo/static/js/web/__common-973ecf36b93f47802cb6e8b606a80052.js" defer></script><script src="/friends/_expo/static/js/web/index-b0fac3218aad91862923f0c3caab983b.js" defer></script>
+</body>
+</html>
