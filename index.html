@@ -1,30 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, shrink-to-fit=no" />
-    <meta name="robots" content="noindex, nofollow" />
-    <meta name="theme-color" content="#020517" />
-    <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <meta property="og:title" content="IQ Zoo" />
-    <meta property="og:description" content="Can you follow the ball?" />
-    <meta property="og:image" content="https://playiqzoo.com/friends/preview.jpg" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <title>IQ Zoo</title>
-    <style>
-      html, body { height: 100%; background: #020517; overscroll-behavior: none; -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
-      body { overflow: hidden; margin: 0; }
-      #root { display: flex; height: 100%; flex: 1; }
-      /* Until the game has been loaded: the ball shines and fades. */
-      #wait { margin: auto; width: 64px; height: 64px; border-radius: 50%; background: radial-gradient(circle at 36% 30%, #fff8d8 0 8%, #ffd15c 26%, #e08c12 68%, #8a4a04); box-shadow: 0 0 60px 18px rgba(255, 176, 50, 0.35); animation: wait 1.8s ease-in-out infinite alternate; }
-      @keyframes wait { from { opacity: 0.35; transform: scale(0.88); } to { opacity: 1; transform: scale(1); } }
-    </style>
-  <link rel="icon" href="/friends/favicon.ico"/></head>
-  <body>
-    <noscript>IQ Zoo needs JavaScript.</noscript>
-    <div id="root"><div id="wait"></div></div>
-  <script src="/friends/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/friends/_expo/static/js/web/__common-126fd82dfdd4de91f89d0f3f1e665347.js" defer></script><script src="/friends/_expo/static/js/web/index-7c00ed896c69ec5f72385f1129c7c0da.js" defer></script>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://oinntzmbuwhmqnyorhhy.supabase.co; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<title>IQ Zoo</title>
+<meta property="og:title" content="IQ Zoo">
+<meta property="og:description" content="Can you follow the ball?">
+<meta property="og:image" content="https://playiqzoo.com/friends/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#040b24">
+<link rel="icon" href="/img/favicon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/friends/open.css">
+<script type="module" src="/friends/open.js"></script>
+</head>
+<body class="home">
+<main class="open">
+  <h1><a href="/">IQ ZOO</a></h1>
+  <img src="/friends/preview.jpg" alt="">
+  <p id="title">Can you follow the ball?</p>
+  <p id="code" dir="ltr"></p>
+  <a id="play" hidden>Play</a>
+  <a class="store android" id="store" href="https://play.google.com/store/apps/details?id=com.playiqzoo.app">
+    <svg viewBox="0 0 24 24"><path fill="#00d2ff" d="M4.2 2.1c-.3.3-.4.7-.4 1.2v17.4c0 .5.1.9.4 1.2L14 12Z"/><path fill="#ffce00" d="m17.4 8.7 3.2 1.8c1.2.7 1.2 2.3 0 3l-3.2 1.8L14 12Z"/><path fill="#00e676" d="M4.2 2.1C4.7 1.6 5.4 1.6 6.200 2l11.200 6.700L14 12Z"/><path fill="#ff3a44" d="M4.2 21.900c.5.5 1.200.5 2 .1l11.200-6.700L14 12Z"/></svg>
+    <span><small data-t="google">Get it on</small>Google Play</span>
+  </a>
+  <p id="soon" data-t="soon" hidden>Coming soon</p>
+</main>
+<footer>
+  <nav class="social">
+      <a href="https://www.instagram.com/iqzoo.app/" data-ev="ig_link" aria-label="Instagram"><svg><use href="/img/social.svg#ig"/></svg></a>
+      <a href="https://www.tiktok.com/@iqzoo1" data-ev="tt_link" aria-label="TikTok"><svg><use href="/img/social.svg#tt"/></svg></a>
+      <a href="https://www.youtube.com/channel/UCyHl0quLF5jay1qt6FkR9hg" data-ev="yt_link" aria-label="YouTube"><svg><use href="/img/social.svg#yt"/></svg></a>
+      <a href="https://www.facebook.com/1442559848949743" data-ev="fb_link" aria-label="Facebook"><svg><use href="/img/social.svg#fb"/></svg></a>
+  </nav>
+  <nav class="legal">
+    <a href="/help.html" data-t="help">Questions</a>
+    <a href="/feedback.html" data-t="feedback">Feedback</a>
+    <a href="/imprint.html" data-t="imprint">Imprint</a>
+    <a href="/privacy.html" data-t="privacy">Privacy</a>
+    <a href="/terms.html" data-t="terms">Terms of Use</a>
+    <a href="/withdraw.html" data-t="withdraw">Withdraw from contract</a>
+    <select id="language" data-label="language" aria-label="Language"></select>
+  </nav>
+</footer>
 </body>
 </html>
